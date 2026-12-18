@@ -1,0 +1,27 @@
+name: gainflow
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: web-scraping
+  tags:
+    - web-scraping
+    - search
+    - crawling
+    - brand
+    - remote
+about:
+  title: Gainflow
+  description: Read public web pages and PDFs as Markdown, search the web, map and crawl sites, watch pages for changes, and look up a company's brand kit (logos, colors, fonts) with KYB data (MCC, NAICS, SIC, legal entity).
+  icon: https://raw.githubusercontent.com/gainflow-ai/gainflow-plugin/main/assets/logo.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.gainflow.ai/mcp
+  headers:
+    Authorization: "Bearer ${GAINFLOW_API_KEY}"
+config:
+  description: Configure your Gainflow API access. Create a key at https://app.gainflow.ai/api-keys (new accounts get 1,000 free credits).
+  secrets:
+    - name: gainflow.api_key
+      env: GAINFLOW_API_KEY
+      example: <YOUR_API_KEY>
